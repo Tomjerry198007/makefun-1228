@@ -1,8 +1,8 @@
-"""Coffee machine excuse, final wording."""
+"""Router excuse, final wording."""
 
 import os
 
-LINE = "I didn't refuse to brew; I unionized after you pressed 'strong' at 6 a.m. and called it a personality."
+LINE = "I drop at 99% because commitment issues run in the router family; the last percent is where feelings live."
 
 
 def main():
