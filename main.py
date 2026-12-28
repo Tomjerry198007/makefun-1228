@@ -1,8 +1,8 @@
-"""Smoke detector review, final wording."""
+"""Fridge complaint, final wording."""
 
 import os
 
-LINE = "One star: the chef flambéed toast again, seasoned the air with panic, and served it medium-rare; I screamed, as any honest critic would."
+LINE = "You open me at 2 a.m., stare like I owe you answers, then blame me for the leftovers you emotionally abandoned on Tuesday."
 
 
 def main():
