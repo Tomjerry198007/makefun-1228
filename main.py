@@ -1,8 +1,8 @@
-"""Router excuse, final wording."""
+"""Smoke detector review, final wording."""
 
 import os
 
-LINE = "I drop at 99% because commitment issues run in the router family; the last percent is where feelings live."
+LINE = "One star: the chef flambéed toast again, seasoned the air with panic, and served it medium-rare; I screamed, as any honest critic would."
 
 
 def main():
