@@ -1,8 +1,8 @@
-"""Fridge complaint, final wording."""
+"""Calendar excuse, final wording."""
 
 import os
 
-LINE = "You open me at 2 a.m., stare like I owe you answers, then blame me for the leftovers you emotionally abandoned on Tuesday."
+LINE = "Sorry I'm late; my calendar invited me to a meeting called 'leave now' and I snoozed it like an alarm with a title."
 
 
 def main():
